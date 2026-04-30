@@ -1,0 +1,94 @@
+.newArrival{
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  padding: 5rem;
+  flex-direction: column;
+}
+
+.heading {
+  font-size: 5rem; 
+  font-weight: 700;
+  line-height:1;
+  letter-spacing: -0.2rem;
+  text-align: center;
+}
+
+.products{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+.product{
+  width: 400px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+}
+.product-detail{
+  margin: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.product-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: lowercase; 
+}
+
+.product-name::first-line {
+  text-transform: capitalize;
+}
+.product .product-thumbnail{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 40px;
+}
+
+.stars{
+  display: flex;
+  gap: 1rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  align-items: center;
+}
+.rating-star{
+  width: 5%;
+}
+
+.price-div{
+  display: flex;
+  gap: 1rem;
+  justify-content: start;
+  align-items: center;
+}
+.price, .previous-price{
+  font-size: 1.5rem;  
+  font-weight: 600;
+}
+
+.previous-price{
+  text-decoration:line-through;
+  opacity: 40%;
+}
+
+.disc{
+  background-color: #FFEBEB;
+  color: red;
+  padding: 0.5rem 0.9rem;
+  border-radius: 62px;
+}
+.view-all-prod-btn{ 
+  font-size: 1.5rem;
+  color: black;
+  letter-spacing: 1px;
+  padding: 1.2rem 5rem;
+  background: none;
+  border: 1.2px solid rgb(187, 181, 181);
+  border-radius: 42px;
+  margin-top: 120px;
+  align-self: center;
+}

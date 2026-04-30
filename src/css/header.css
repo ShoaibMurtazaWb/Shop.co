@@ -1,0 +1,129 @@
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: #000;
+}
+
+/* Utility */
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.flex-center {
+  justify-content: center;
+}
+
+.flex-between {
+  justify-content: space-between;
+}
+
+.flex-gap-sm {
+  gap: 0.75em;
+}
+
+.flex-gap-md {
+  gap: 1.5em;
+}
+
+/* Top Notification */
+.headNotify {
+  height: 2.375rem; /* ~38px */
+  background-color: #000;
+  color: #fff;
+  font-size: 0.75rem;
+  position: relative;
+}
+
+.signUpNotify {
+  font-weight: 600;
+  margin-left: 0.3em;
+  text-decoration: underline;
+  color: #fff;
+}
+
+.closeNotify {
+  position: absolute;
+  right: 1.25rem;
+  font-size: 1.125rem;
+  cursor: pointer;
+}
+
+/* Main Header */
+.headerDiv {
+  height: 6rem; 
+  padding: 0 6.3rem;
+  background-color: #fff;
+}
+
+/* Header Left Group */
+.headerLeft {
+  flex-shrink: 0;
+  gap: 5.4em;
+}
+
+/* Logo */
+.siteLogo img {
+  height: 2rem;
+  display: block;
+}
+
+/* Navigation */
+.navBar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.navBar a {
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #000;
+  transition: opacity 0.2s ease;
+}
+
+.navBar a:hover {
+  opacity: 0.7;
+}
+
+/* Search Bar  */
+.searchBar {
+  flex: 1;
+  max-width: 42rem;
+  height: 3em;
+  background-color: #f0f0f0;
+  border-radius: 3.875rem;
+  padding: 0 1em;
+}
+
+.searchBar img {
+  width: 1.2em;
+}
+
+.searchBar input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+/* Cart & Login Icons */
+.cartLogin img {
+  width: 1.5rem;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.cartLogin img:hover {
+  opacity: 0.7;
+}
